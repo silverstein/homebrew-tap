@@ -1,6 +1,6 @@
 cask "minutes" do
-  version "0.38.0"
-  sha256 "51dae03c9e29cb4d2072ea4cd5a7309919e0c900e961400e17c6e1c2b8735a21"
+  version "0.39.0"
+  sha256 "e9f42423591f6f6bc6b9eea91cf7c4ed2e8ccd7450bb99fe7d3df84b5e2e0731"
 
   url "https://github.com/silverstein/minutes/releases/download/v#{version}/Minutes_#{version}_aarch64.dmg"
   name "Minutes"
