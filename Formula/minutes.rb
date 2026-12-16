@@ -1,7 +1,7 @@
 class Minutes < Formula
   desc "Conversation memory for AI assistants — record, transcribe, search"
   homepage "https://useminutes.app"
-  url "https://github.com/silverstein/minutes.git", tag: "v0.44.1"
+  url "https://github.com/silverstein/minutes.git", tag: "v0.45.0"
   license "MIT"
 
   depends_on "cmake" => :build
@@ -23,8 +23,8 @@ class Minutes < Formula
   on_macos do
     on_arm do
       resource "sherpa-plugin" do
-        url "https://github.com/silverstein/minutes/releases/download/v0.44.1/minutes-macos-arm64-sherpa-shared.tar.gz"
-        sha256 "144106435f666bb535e411359550e65a0e11f097c952e0e5cbc5c17bcafa268e"
+        url "https://github.com/silverstein/minutes/releases/download/v0.45.0/minutes-macos-arm64-sherpa-shared.tar.gz"
+        sha256 "1b9c020d31be6271c3551ba98d6a2ff3a9a1446d509d1fe239f4fefa507fefa0"
       end
     end
   end
